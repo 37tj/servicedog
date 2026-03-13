@@ -302,16 +302,45 @@
     right: 5%;
     top: 50%;
     transform: translateY(-50%);
-    width: 360px;
-    height: 400px;
-    background: rgba(255,255,255,0.04);
-    border: 1px solid rgba(255,255,255,0.09);
-    border-radius: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 7rem;
-    backdrop-filter: blur(10px);
+    width: 380px;
+    height: 460px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 32px 80px rgba(0,0,0,0.45), 0 0 0 1px rgba(255,255,255,0.08);
+    animation: fadeUp 1s 0.5s ease both;
+  }
+
+  .hero-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+
+  .hero-visual-overlay {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 120px;
+    background: linear-gradient(to top, rgba(26,58,42,0.85) 0%, transparent 100%);
+    border-radius: 0 0 24px 24px;
+  }
+
+  .hero-visual-badge {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(200,150,62,0.92);
+    backdrop-filter: blur(8px);
+    color: white;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 7px 16px;
+    border-radius: 50px;
+    white-space: nowrap;
   }
 
   /* ─── TRUST BAR ─── */
@@ -858,7 +887,16 @@
         <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label">Customer Rating</span></div>
       </div>
     </div>
-    <div class="hero-visual">🐕</div>
+    <div class="hero-visual">
+      <img
+        src="https://images.pexels.com/photos/30157132/pexels-photo-30157132.jpeg?auto=compress&cs=tinysrgb&w=760&h=920&fit=crop"
+        alt="Golden retriever service dog wearing a vest outdoors"
+        loading="eager"
+        onerror="this.style.display='none';this.parentElement.style.fontSize='6rem';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';this.parentElement.innerText='🐕';"
+      >
+      <div class="hero-visual-overlay"></div>
+      <div class="hero-visual-badge">🐾 Registered Service Dog</div>
+    </div>
   </section>
 
   <!-- TRUST BAR -->
@@ -1262,7 +1300,7 @@
           What if I have an issue with my certificate?
           <div class="faq-icon">+</div>
         </button>
-        <div class="faq-answer">We want every customer to be completely satisfied. If there's a typo, incorrect detail, or any other issue with your certificate, simply reach out to our support team at support@pawcertify.ca and we'll fix it promptly at no extra cost. For any other concerns about your order, please contact us before anything else — we respond quickly and resolve most issues the same day.</div>
+        <div class="faq-answer">We want every customer to be completely satisfied. If there's a typo, incorrect detail, or any other issue with your certificate, simply reach out to our support team at <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="80f3f5f0f0eff2f4c0f0e1f7e3e5f2f4e9e6f9aee3e1">[email&#160;protected]</a> and we'll fix it promptly at no extra cost. For any other concerns about your order, please contact us before anything else — we respond quickly and resolve most issues the same day.</div>
       </div>
 
     </div>
@@ -1280,7 +1318,7 @@
           <div class="contact-icon">📧</div>
           <div>
             <div style="font-weight:600; margin-bottom:2px;">Email</div>
-            <div>hello@pawcertify.ca</div>
+            <div><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="741c1118181b34041503171106001d120d5a1715">[email&#160;protected]</a></div>
           </div>
         </div>
         <div class="contact-item">
@@ -1424,7 +1462,7 @@
     </ul>
 
     <h2>Contact Us</h2>
-    <p>Email us at <strong>hello@pawcertify.ca</strong> or use the contact form on our homepage. We respond to all inquiries within 2–4 hours on business days.</p>
+    <p>Email us at <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b6ded3dadad9f6c6d7c1d5d3c4c2dfd0cf98d5d7">[email&#160;protected]</a></strong> or use the contact form on our homepage. We respond to all inquiries within 2–4 hours on business days.</p>
   </div>
   <div class="inner-footer">
     <p>© 2024 PawCertify Canada &nbsp;·&nbsp; <button onclick="showPage('home')">Back to Home</button></p>
@@ -1479,7 +1517,7 @@
     <p>We use cookies to improve your experience. This includes essential cookies (required for checkout), analytics cookies (Google Analytics — aggregated and anonymized), and optional marketing cookies (only placed with your explicit consent via our cookie banner). You can disable non-essential cookies through your browser settings.</p>
 
     <h2>6. Your Rights Under PIPEDA</h2>
-    <p>As a Canadian resident, you have the right to access, correct, or request deletion of your personal information. To exercise these rights, contact us at <strong>privacy@pawcertify.ca</strong>. We will respond within 30 days. You may also file a complaint with the Office of the Privacy Commissioner of Canada at priv.gc.ca.</p>
+    <p>As a Canadian resident, you have the right to access, correct, or request deletion of your personal information. To exercise these rights, contact us at <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="fc8c8e958a9d9f85bc8c9d8b9f998e88959a85d29f9d">[email&#160;protected]</a></strong>. We will respond within 30 days. You may also file a complaint with the Office of the Privacy Commissioner of Canada at priv.gc.ca.</p>
 
     <h2>7. Data Security</h2>
     <p>We use SSL/TLS encryption for all data in transit, secure cloud hosting with access controls, and regular security reviews. If you believe your account has been compromised, contact us immediately.</p>
@@ -1491,7 +1529,7 @@
     <p>We may update this policy periodically. Material changes will be communicated by email. Continued use of our service constitutes acceptance of the updated policy.</p>
 
     <h2>10. Contact</h2>
-    <p><strong>Email:</strong> privacy@pawcertify.ca<br>
+    <p><strong>Email:</strong> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f686849f8097958fb6869781959384829f908fd89597">[email&#160;protected]</a><br>
     <strong>Mail:</strong> PawCertify Canada, Privacy Officer, [Your Address], Canada</p>
   </div>
   <div class="inner-footer">
@@ -1516,7 +1554,7 @@
     <h2>Contact Us First</h2>
     <p>If anything is wrong with your certificate — a typo, incorrect detail, or delivery issue — we will fix it promptly at no extra cost. To raise a concern:</p>
     <ul>
-      <li>Email <strong>support@pawcertify.ca</strong> within 14 days of your purchase.</li>
+      <li>Email <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="04777174746b767044746573676176706d627d2a6765">[email&#160;protected]</a></strong> within 14 days of your purchase.</li>
       <li>Include your order number and a description of the issue.</li>
       <li>We will respond within 1 business day.</li>
     </ul>
@@ -1538,7 +1576,7 @@
 
     <h2>Get Help</h2>
     <p>We genuinely want to resolve any issue you have. Please reach out — you'll be surprised how quickly we can help.<br>
-    <strong>Email:</strong> support@pawcertify.ca &nbsp;·&nbsp; Response time: within 1 business day (Mon–Fri)</p>
+    <strong>Email:</strong> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="12616762627d606652627365717760667b746b3c7173">[email&#160;protected]</a> &nbsp;·&nbsp; Response time: within 1 business day (Mon–Fri)</p>
   </div>
   <div class="inner-footer">
     <p>© 2024 PawCertify Canada &nbsp;·&nbsp; <button onclick="showPage('home')">Back to Home</button></p>
@@ -1547,7 +1585,7 @@
 
 <div class="toast" id="toast"></div>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 // ─── PAGE ROUTING ───
 function showPage(name) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
@@ -1696,34 +1734,4 @@ const provinceData = {
   PE: {
     name: '🦞 Prince Edward Island — PEI Human Rights Act',
     content: `<p>The PEI Human Rights Act protects service animal handlers from discrimination in public places, housing, and services. There is no provincial certification program, which makes private identification especially helpful on the Island.</p>
-    <p>A PawCertify certificate gives PEI handlers a professional, easily-presentable credential — whether in Charlottetown businesses, rental properties, or when travelling on and off the Island.</p>`
-  }
-};
-
-function showProvince(code, card) {
-  const data = provinceData[code];
-  if (!data) return;
-  document.querySelectorAll('.province-card').forEach(c => c.classList.remove('active'));
-  card.classList.add('active');
-  const detail = document.getElementById('provinceDetail');
-  document.getElementById('prov-name').textContent = data.name;
-  document.getElementById('prov-content').innerHTML = data.content;
-  detail.classList.add('active');
-  setTimeout(() => detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
-}
-
-// ─── CONTACT FORM ───
-function submitForm() {
-  showToast('✓ Message sent! We\'ll respond within 2–4 hours.');
-}
-
-// ─── TOAST ───
-function showToast(msg) {
-  const t = document.getElementById('toast');
-  t.textContent = msg;
-  t.style.display = 'block';
-  setTimeout(() => { t.style.display = 'none'; }, 3500);
-}
-</script>
-</body>
-</html>
+    <p>A PawCertify certificate gives PEI handlers a professional, easily-presentable credential — whether in Charlottetown businesses, renta
